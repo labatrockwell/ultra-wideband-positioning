@@ -1063,7 +1063,16 @@
         }
 
         // ===== Initialize Everything =====
-        init3DScene();
+        try {
+            init3DScene();
+        } catch(e) {
+            console.warn('3D viewer unavailable:', e);
+            const container = document.getElementById('viewer3d');
+            container.style.display = 'flex';
+            container.style.alignItems = 'center';
+            container.style.justifyContent = 'center';
+            container.innerHTML = '<p style="color:#aaa;font-size:1em;">3D viewer unavailable (WebGL not supported)</p>';
+        }
 
         // Initialize all 8 anchors on page load
         initializeAnchors();

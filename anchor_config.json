@@ -1,9 +1,9 @@
 {
   "room": {
-    "width": 4.0,
-    "depth": 3.0,
-    "height": 2.5,
-    "description": "Room dimensions in meters (width=x, depth=y, height=z)"
+    "width": 3.3528,
+    "depth": 1.8288,
+    "height": 2.4384,
+    "description": "Room dimensions in meters (width=x, depth=y, height=z) // w = 11ft, depth = 6ft, ehight = 8ft"
   },
   "coordinate_system": {
     "origin": "South-West corner at floor level",
@@ -13,24 +13,24 @@
   },
   "anchors": {
     "0": {
-      "position": [0.0, 2.5, 0.0],
-      "description": "North-West corner, ceiling",
+      "position": [1.7018, 0, 1.1684],
+      "description": "front center",
       "enabled": true
     },
     "1": {
-      "position": [3.5, 3.0, 1.0],
-      "description": "North-East corner, ceiling",
+      "position": [3.3528, 1.8288, 1.5494],
+      "description": "back right",
       "enabled": true
     },
     "2": {
-      "position": [3.5, 0.4, 0.6],
-      "description": "South-East corner, mid-height",
+      "position": [0, 1.8288, 1.5494],
+      "description": "back left",
       "enabled": true
     },
     "3": {
       "position": [0.0, 0.5, 2.4],
       "description": "South-West corner, mid-height",
-      "enabled": true
+      "enabled": false
     },
     "4": {
       "position": [2.0, 3.0, 0.0],
@@ -54,7 +54,7 @@
     }
   },
   "positioning": {
-    "min_anchors": 4,
+    "min_anchors": 3,
     "max_residual": 0.5,
     "outlier_threshold": 0.3,
     "kalman_filter": {
@@ -68,14 +68,14 @@
   "calibration": {
     "_comment": "Distance calibration data for UWB ranging. Per-anchor corrections applied in software, device_parameters sent to BU03 via AT+SETDEV",
     "per_anchor": {
-      "0": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "1": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "2": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "3": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "4": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "5": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "6": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []},
-      "7": {"scale_factor": 1.0, "offset_mm": 0.0, "measurements": []}
+      "0": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "1": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "2": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "3": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "4": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "5": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "6": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] },
+      "7": { "scale_factor": 1.0, "offset_mm": 0.0, "measurements": [] }
     },
     "device_parameters": {
       "antenna_delay": 16336,
